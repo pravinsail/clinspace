@@ -1,0 +1,17 @@
+{
+  "content_type": "application/json",
+  "payload_hash": null,
+  "record_count_estimate": 1,
+  "schema_preview": {
+    "study_keys": [
+      "protocolSection"
+    ],
+    "top_level_keys": [
+      "studies"
+    ]
+  },
+  "source_name": "sample_nct_payload",
+  "source_type": "clinicaltrials_gov_api",
+  "source_uri": "https://clinicaltrials.gov/api/v2/studies",
+  "storage_path": "data/raw/clinicaltrials/sample_nct_payload.json"
+}

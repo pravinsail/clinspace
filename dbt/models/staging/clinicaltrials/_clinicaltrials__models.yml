@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_ctgov_studies
+    columns:
+      - name: nct_id
+        tests:
+          - not_null
+          - unique
+      - name: status_standardized
+        tests:
+          - not_null
+
+  - name: stg_ctgov_locations
+    columns:
+      - name: nct_id
+        tests:
+          - not_null

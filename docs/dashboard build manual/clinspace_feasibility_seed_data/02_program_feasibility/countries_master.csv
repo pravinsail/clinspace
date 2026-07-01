@@ -1,0 +1,12 @@
+country_code,country_name,region,registry_data_availability_score,regulatory_predictability_score,contracting_speed_score,site_network_depth_score,diversity_access_base_score,data_class,source_ids
+US,United States,North America,88,78,55,82,70,mock_reference,SRC-MOCK-SPONSOR-OPS
+DE,Germany,Europe,82,86,62,80,72,mock_reference,SRC-MOCK-SPONSOR-OPS
+FR,France,Europe,78,80,58,76,70,mock_reference,SRC-MOCK-SPONSOR-OPS
+ES,Spain,Europe,76,74,54,74,68,mock_reference,SRC-MOCK-SPONSOR-OPS
+IT,Italy,Europe,75,72,60,73,67,mock_reference,SRC-MOCK-SPONSOR-OPS
+GB,United Kingdom,Europe,80,76,57,78,74,mock_reference,SRC-MOCK-SPONSOR-OPS
+NL,Netherlands,Europe,74,82,50,77,75,mock_reference,SRC-MOCK-SPONSOR-OPS
+PL,Poland,Europe,68,66,48,70,62,mock_reference,SRC-MOCK-SPONSOR-OPS
+CA,Canada,North America,79,75,52,76,72,mock_reference,SRC-MOCK-SPONSOR-OPS
+AU,Australia,Asia-Pacific,73,78,45,73,70,mock_reference,SRC-MOCK-SPONSOR-OPS
+JP,Japan,Asia-Pacific,76,68,64,74,66,mock_reference,SRC-MOCK-SPONSOR-OPS

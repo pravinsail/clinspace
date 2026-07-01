@@ -1,0 +1,8 @@
+approval_id,study_id,approval_stage,approval_status,review_round_mock,unresolved_comment_count_mock,decision_rationale_mock,decision_date_mock,data_class,source_ids
+APR-5D4VUEER,STDY-INEST-PDAC-P2,feasibility_review_board,approved_with_conditions,3,5,Proceed with selected countries and backup sites,2026-04-11,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-25LOXYPH,STDY-INEST-CRC-P2,feasibility_review_board,approved_with_conditions,3,2,Proceed after mitigation of evidence gaps,2026-04-22,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-925DSIUA,STDY-INEST-MEL-P2,feasibility_review_board,not_approved,3,5,Hold pending protocol/document readiness,2026-04-24,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-W8AFMNE6,STDY-MRNA-MEL-P3,feasibility_review_board,approved_with_conditions,3,4,Hold pending protocol/document readiness,2026-04-18,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-0EVZYMKX,STDY-NSCLC-IO-P3,feasibility_review_board,approved_with_conditions,2,3,Proceed after mitigation of evidence gaps,2026-04-16,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-BPTPDWR1,STDY-CART-MM-P12,feasibility_review_board,approved_with_conditions,3,2,Proceed after mitigation of evidence gaps,2026-04-26,mock_governance,SRC-MOCK-SPONSOR-OPS
+APR-TU91JGJT,STDY-TDXD-BC-P3,feasibility_review_board,approved_with_conditions,1,4,Hold pending protocol/document readiness,2026-04-11,mock_governance,SRC-MOCK-SPONSOR-OPS

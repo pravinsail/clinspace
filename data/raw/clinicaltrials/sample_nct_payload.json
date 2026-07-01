@@ -1,0 +1,83 @@
+{
+  "studies": [
+    {
+      "protocolSection": {
+        "identificationModule": {
+          "nctId": "NCT00000001",
+          "briefTitle": "Synthetic Glioblastoma Study",
+          "officialTitle": "Synthetic Phase 2 Glioblastoma Feasibility Study",
+          "acronym": "SYN-GBM-2"
+        },
+        "statusModule": {
+          "overallStatus": "RECRUITING",
+          "studyFirstPostDateStruct": {
+            "date": "2025-08-01"
+          },
+          "primaryCompletionDateStruct": {
+            "date": "2027-01-15"
+          },
+          "lastUpdatePostDateStruct": {
+            "date": "2026-03-20"
+          }
+        },
+        "sponsorCollaboratorsModule": {
+          "leadSponsor": {
+            "name": "ClinSpace Therapeutics",
+            "class": "INDUSTRY"
+          }
+        },
+        "conditionsModule": {
+          "conditions": [
+            "Glioblastoma"
+          ],
+          "keywords": [
+            "Neuro-oncology",
+            "Biomarker"
+          ]
+        },
+        "designModule": {
+          "studyType": "INTERVENTIONAL",
+          "phases": [
+            "PHASE2"
+          ],
+          "enrollmentInfo": {
+            "count": 120,
+            "type": "ESTIMATED"
+          }
+        },
+        "contactsLocationsModule": {
+          "locations": [
+            {
+              "facility": {
+                "name": "Charite Berlin"
+              },
+              "city": "Berlin",
+              "state": "Berlin",
+              "zip": "10117",
+              "country": "Germany",
+              "status": "RECRUITING",
+              "geoPoint": {
+                "lat": 52.52,
+                "lon": 13.405
+              }
+            },
+            {
+              "facility": {
+                "name": "Hospital Clinic Barcelona"
+              },
+              "city": "Barcelona",
+              "state": "Catalonia",
+              "zip": "08036",
+              "country": "Spain",
+              "status": "NOT_YET_RECRUITING",
+              "geoPoint": {
+                "lat": 41.387,
+                "lon": 2.168
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+study_id,criterion_id,criterion_text_mock,criterion_type,criterion_category,restrictiveness_score_mock,data_availability_score_mock,screen_failure_driver_flag,source_ids,data_class
+STDY-INEST-PDAC-P2,ELG-WXE6SY,ECOG performance status 0-1,inclusion,operational,74,66,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-OKEP7Y,Adequate organ function by local/central lab,inclusion,clinical_lab,62,61,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-WKTAKP,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,60,81,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-QPHR62,No uncontrolled infection,exclusion,safety,37,61,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-XKXWD8,Tumor tissue available for sequencing,inclusion,individualized_product,84,52,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-YIHAIR,Successful neoantigen prediction/manufacturing release,inclusion,individualized_product,86,46,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-Q5UZNO,Prior treatment restrictions per protocol,exclusion,treatment_history,66,77,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-PDAC-P2,ELG-XA11DP,Measurable disease per RECIST if metastatic setting,inclusion,imaging,52,76,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-2ZQU7E,ECOG performance status 0-1,inclusion,operational,68,84,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-2Y9V86,Adequate organ function by local/central lab,inclusion,clinical_lab,73,65,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-P6QF5Q,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,57,68,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-4J1RIP,No uncontrolled infection,exclusion,safety,41,60,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-IM6CFN,Tumor tissue available for sequencing,inclusion,individualized_product,81,46,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-ZCOTOH,Successful neoantigen prediction/manufacturing release,inclusion,individualized_product,97,56,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-O18A5U,ctDNA positive after surgery,inclusion,biomarker,95,61,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-AM148P,Prior treatment restrictions per protocol,exclusion,treatment_history,69,60,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-CRC-P2,ELG-RJRNY2,Measurable disease per RECIST if metastatic setting,inclusion,imaging,52,82,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-479T6V,ECOG performance status 0-1,inclusion,operational,64,88,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-DP5GJL,Adequate organ function by local/central lab,inclusion,clinical_lab,71,76,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-L1N13J,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,52,94,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-Q0B8IC,No uncontrolled infection,exclusion,safety,33,62,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-18HAFE,Tumor tissue available for sequencing,inclusion,individualized_product,80,37,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-UHZ1GV,Successful neoantigen prediction/manufacturing release,inclusion,individualized_product,87,30,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-2FLU7U,Prior treatment restrictions per protocol,exclusion,treatment_history,74,89,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-INEST-MEL-P2,ELG-OZCYWD,Measurable disease per RECIST if metastatic setting,inclusion,imaging,56,79,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-4VE92M,ECOG performance status 0-1,inclusion,operational,77,71,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-XCXAPR,Adequate organ function by local/central lab,inclusion,clinical_lab,70,75,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-8W3ZP0,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,58,58,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-W71Q3V,No uncontrolled infection,exclusion,safety,42,95,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-43D5IQ,Tumor tissue available for sequencing,inclusion,individualized_product,89,53,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-MRLRMJ,Successful neoantigen prediction/manufacturing release,inclusion,individualized_product,92,53,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-5ZJA8D,Prior treatment restrictions per protocol,exclusion,treatment_history,75,80,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-MRNA-MEL-P3,ELG-R1YXR2,Measurable disease per RECIST if metastatic setting,inclusion,imaging,49,77,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-KOIXNT,ECOG performance status 0-1,inclusion,operational,75,74,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-P0LZJJ,Adequate organ function by local/central lab,inclusion,clinical_lab,60,62,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-ZL08YG,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,65,77,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-JV1V93,No uncontrolled infection,exclusion,safety,41,94,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-IGATJ9,Prior treatment restrictions per protocol,exclusion,treatment_history,71,88,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-NSCLC-IO-P3,ELG-ZE5R5U,Measurable disease per RECIST if metastatic setting,inclusion,imaging,62,91,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-RM8J5E,ECOG performance status 0-1,inclusion,operational,66,65,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-OCWBFU,Adequate organ function by local/central lab,inclusion,clinical_lab,66,60,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-DIUOVW,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,66,70,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-N6KVPU,No uncontrolled infection,exclusion,safety,33,72,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-V08HHX,Tumor tissue available for sequencing,inclusion,individualized_product,82,65,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-ITFOYQ,Successful neoantigen prediction/manufacturing release,inclusion,individualized_product,85,31,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-IZZQY7,Prior treatment restrictions per protocol,exclusion,treatment_history,68,90,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-PTX63C,Measurable disease per RECIST if metastatic setting,inclusion,imaging,52,70,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-CART-MM-P12,ELG-2V37PQ,Apheresis eligibility and adequate venous access,inclusion,cell_therapy,81,66,True,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-Z7SRCB,ECOG performance status 0-1,inclusion,operational,77,59,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-0VAIY4,Adequate organ function by local/central lab,inclusion,clinical_lab,57,52,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-9YJB1Q,No active autoimmune disease requiring systemic treatment,exclusion,medical_history,64,81,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-6GVWRD,No uncontrolled infection,exclusion,safety,43,72,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-OLDFOR,Prior treatment restrictions per protocol,exclusion,treatment_history,74,56,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction
+STDY-TDXD-BC-P3,ELG-3TQLL8,Measurable disease per RECIST if metastatic setting,inclusion,imaging,59,56,False,SRC-MOCK-SPONSOR-OPS,mock_protocol_abstraction

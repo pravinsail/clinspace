@@ -1,0 +1,17 @@
+question_id,question_text,question_domain,answer_type
+Q-PI-001,PI has prior experience in this indication,PI qualification,yes_no
+Q-PI-002,PI has conducted similar phase and intervention type,PI qualification,score_1_5
+Q-PT-001,Number of patients seen annually matching broad indication,Patient pool,integer
+Q-PT-002,Evidence source for patient estimate,Patient pool,enum
+Q-PT-003,Expected screen failure drivers,Patient pool,multi_select
+Q-CAP-001,Research coordinator FTE available for this study,Capacity,decimal
+Q-CAP-002,Pharmacy can support IMP storage/preparation,Capacity,yes_no
+Q-CAP-003,Local sample processing capability available,Capacity,yes_no
+Q-CAP-004,Imaging capability and report turnaround meet protocol,Capacity,yes_no
+Q-START-001,Expected EC/IRB approval timeline in days,Startup,integer
+Q-START-002,Expected CTA/budget negotiation timeline in days,Startup,integer
+Q-QUAL-001,Open major audit findings in last 3 years,Quality,integer
+Q-DIG-001,Site can support EDC/eCOA/eConsent workflow,Digital,score_1_5
+Q-IND-001,Tumor tissue collection/NGS logistics support available,Individualized product,yes_no
+Q-IND-002,Site can meet individualized product chain-of-identity/custody requirements,Individualized product,score_1_5
+Q-CELL-001,Apheresis and cryoshipment capability available,Cell therapy,yes_no

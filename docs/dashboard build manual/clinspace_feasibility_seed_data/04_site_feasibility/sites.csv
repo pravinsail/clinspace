@@ -1,0 +1,76 @@
+site_id,study_id,site_name_mock,country_code,site_type_mock,prior_sponsor_experience_flag_mock,pi_indication_experience_score_mock,gcp_training_current_flag_mock,has_molecular_testing_access_mock,has_central_imaging_experience_mock,has_pharmacy_capacity_mock,has_apheresis_capability_mock,active_competing_trials_mock,data_class,source_ids
+SITE-0001,STDY-INEST-PDAC-P2,West Coast Comprehensive Cancer Center 1,US,large_regional_hospital,False,96,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0002,STDY-INEST-PDAC-P2,West Coast Comprehensive Cancer Center 2,US,molecular_oncology_unit,False,63,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0003,STDY-INEST-PDAC-P2,Munich University Oncology Center 1,DE,large_regional_hospital,False,88,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0004,STDY-INEST-PDAC-P2,Heidelberg Comprehensive Cancer Center 2,DE,community_oncology_network,True,73,False,True,True,False,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0005,STDY-INEST-PDAC-P2,Paris Academic Oncology Site 1,FR,molecular_oncology_unit,True,78,True,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0006,STDY-INEST-PDAC-P2,Lyon Regional Cancer Center 2,FR,community_oncology_network,False,82,False,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0007,STDY-INEST-PDAC-P2,Valencia Cancer Trial Site,ES,academic_cancer_center,True,69,True,True,True,True,True,3,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0008,STDY-INEST-PDAC-P2,Manchester Oncology Network 1,GB,molecular_oncology_unit,False,68,True,True,True,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0009,STDY-INEST-PDAC-P2,Manchester Oncology Network 2,GB,academic_cancer_center,True,94,True,True,True,True,False,3,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0010,STDY-INEST-PDAC-P2,Amsterdam Comprehensive Cancer Centre,NL,molecular_oncology_unit,False,68,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0011,STDY-INEST-PDAC-P2,Vancouver Cancer Trials Site,CA,large_regional_hospital,False,98,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0012,STDY-INEST-CRC-P2,Texas Oncology Research Site 1,US,molecular_oncology_unit,True,88,True,True,False,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0013,STDY-INEST-CRC-P2,Memorial Academic Cancer Institute 2,US,molecular_oncology_unit,False,83,True,True,False,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0014,STDY-INEST-CRC-P2,Frankfurt Molecular Oncology Unit 1,DE,community_oncology_network,True,90,True,True,False,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0015,STDY-INEST-CRC-P2,Munich University Oncology Center 2,DE,molecular_oncology_unit,False,87,True,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0016,STDY-INEST-CRC-P2,Lyon Regional Cancer Center 1,FR,academic_cancer_center,True,63,True,True,False,True,True,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0017,STDY-INEST-CRC-P2,Lyon Regional Cancer Center 2,FR,large_regional_hospital,True,75,True,True,False,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0018,STDY-INEST-CRC-P2,Valencia Cancer Trial Site,ES,large_regional_hospital,True,91,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0019,STDY-INEST-CRC-P2,Edinburgh Cancer Trials Unit 1,GB,community_oncology_network,False,84,True,True,False,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0020,STDY-INEST-CRC-P2,Edinburgh Cancer Trials Unit 2,GB,large_regional_hospital,False,98,True,True,True,True,True,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0021,STDY-INEST-CRC-P2,Rotterdam Molecular Oncology Site,NL,academic_cancer_center,True,86,True,True,False,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0022,STDY-INEST-CRC-P2,Vancouver Cancer Trials Site,CA,academic_cancer_center,True,82,True,True,False,False,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0023,STDY-INEST-MEL-P2,US Oncology Center Boston 1,US,large_regional_hospital,True,73,False,True,True,False,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0024,STDY-INEST-MEL-P2,US Oncology Center Boston 2,US,molecular_oncology_unit,False,77,True,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0025,STDY-INEST-MEL-P2,Heidelberg Comprehensive Cancer Center 1,DE,community_oncology_network,True,81,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0026,STDY-INEST-MEL-P2,Hamburg Oncology Network 2,DE,large_regional_hospital,True,81,True,True,True,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0027,STDY-INEST-MEL-P2,Paris Academic Oncology Site 1,FR,academic_cancer_center,True,78,True,True,True,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0028,STDY-INEST-MEL-P2,Lyon Regional Cancer Center 2,FR,large_regional_hospital,False,76,True,True,True,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0029,STDY-INEST-MEL-P2,Barcelona Oncology Research Unit,ES,academic_cancer_center,True,79,True,True,True,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0030,STDY-INEST-MEL-P2,London Academic Cancer Centre 1,GB,academic_cancer_center,False,96,False,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0031,STDY-INEST-MEL-P2,Edinburgh Cancer Trials Unit 2,GB,academic_cancer_center,True,89,True,True,True,False,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0032,STDY-INEST-MEL-P2,Rotterdam Molecular Oncology Site,NL,large_regional_hospital,True,62,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0033,STDY-INEST-MEL-P2,Montreal Oncology Institute,CA,large_regional_hospital,False,69,True,True,True,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0034,STDY-MRNA-MEL-P3,US Oncology Center Boston 1,US,large_regional_hospital,True,77,True,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0035,STDY-MRNA-MEL-P3,Southeast Thoracic Oncology Group 2,US,molecular_oncology_unit,True,96,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0036,STDY-MRNA-MEL-P3,Hamburg Oncology Network 1,DE,molecular_oncology_unit,False,75,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0037,STDY-MRNA-MEL-P3,Munich University Oncology Center 2,DE,molecular_oncology_unit,True,60,True,True,False,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0038,STDY-MRNA-MEL-P3,Lyon Regional Cancer Center 1,FR,community_oncology_network,False,73,True,True,False,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0039,STDY-MRNA-MEL-P3,Paris Academic Oncology Site 2,FR,large_regional_hospital,True,90,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0040,STDY-MRNA-MEL-P3,Madrid Academic Hospital,ES,community_oncology_network,True,93,False,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0041,STDY-MRNA-MEL-P3,Manchester Oncology Network 1,GB,large_regional_hospital,True,84,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0042,STDY-MRNA-MEL-P3,Manchester Oncology Network 2,GB,molecular_oncology_unit,True,74,True,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0043,STDY-MRNA-MEL-P3,Rotterdam Molecular Oncology Site,NL,academic_cancer_center,True,75,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0044,STDY-MRNA-MEL-P3,Montreal Oncology Institute,CA,molecular_oncology_unit,False,79,True,True,True,False,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0045,STDY-NSCLC-IO-P3,Texas Oncology Research Site 1,US,molecular_oncology_unit,False,59,True,False,True,True,False,3,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0046,STDY-NSCLC-IO-P3,Southeast Thoracic Oncology Group 2,US,community_oncology_network,False,94,True,True,True,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0047,STDY-NSCLC-IO-P3,Frankfurt Molecular Oncology Unit 1,DE,large_regional_hospital,False,63,True,False,True,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0048,STDY-NSCLC-IO-P3,Hamburg Oncology Network 2,DE,academic_cancer_center,True,80,False,True,False,True,False,4,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0049,STDY-NSCLC-IO-P3,Paris Academic Oncology Site 1,FR,large_regional_hospital,False,80,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0050,STDY-NSCLC-IO-P3,Lyon Regional Cancer Center 2,FR,molecular_oncology_unit,False,66,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0051,STDY-NSCLC-IO-P3,Valencia Cancer Trial Site,ES,molecular_oncology_unit,True,55,True,False,False,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0052,STDY-NSCLC-IO-P3,Rome Academic Cancer Center,IT,community_oncology_network,True,83,False,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0053,STDY-NSCLC-IO-P3,Manchester Oncology Network 1,GB,academic_cancer_center,True,73,True,True,False,True,False,5,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0054,STDY-NSCLC-IO-P3,London Academic Cancer Centre 2,GB,large_regional_hospital,False,67,True,True,True,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0055,STDY-NSCLC-IO-P3,Vancouver Cancer Trials Site,CA,academic_cancer_center,False,63,True,True,True,True,True,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0056,STDY-CART-MM-P12,Southeast Thoracic Oncology Group 1,US,community_oncology_network,True,75,True,False,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0057,STDY-CART-MM-P12,Texas Oncology Research Site 2,US,large_regional_hospital,True,82,True,True,False,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0058,STDY-CART-MM-P12,Heidelberg Comprehensive Cancer Center 1,DE,community_oncology_network,True,98,True,True,True,False,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0059,STDY-CART-MM-P12,Frankfurt Molecular Oncology Unit 2,DE,academic_cancer_center,False,64,True,False,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0060,STDY-CART-MM-P12,Lyon Regional Cancer Center 1,FR,academic_cancer_center,True,76,True,True,False,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0061,STDY-CART-MM-P12,Paris Academic Oncology Site 2,FR,specialized_cell_therapy_center,False,78,True,True,True,False,True,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0062,STDY-CART-MM-P12,Edinburgh Cancer Trials Unit 1,GB,large_regional_hospital,True,62,True,False,False,True,True,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0063,STDY-CART-MM-P12,Manchester Oncology Network 2,GB,academic_cancer_center,False,79,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0064,STDY-CART-MM-P12,Toronto Cancer Research Centre,CA,community_oncology_network,True,65,False,True,True,True,True,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0065,STDY-TDXD-BC-P3,Memorial Academic Cancer Institute 1,US,large_regional_hospital,True,98,True,False,True,True,False,3,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0066,STDY-TDXD-BC-P3,West Coast Comprehensive Cancer Center 2,US,molecular_oncology_unit,False,80,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0067,STDY-TDXD-BC-P3,Hamburg Oncology Network 1,DE,large_regional_hospital,True,77,True,False,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0068,STDY-TDXD-BC-P3,Frankfurt Molecular Oncology Unit 2,DE,molecular_oncology_unit,False,88,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0069,STDY-TDXD-BC-P3,Marseille Oncology Institute 1,FR,large_regional_hospital,True,62,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0070,STDY-TDXD-BC-P3,Marseille Oncology Institute 2,FR,large_regional_hospital,False,69,True,True,True,True,False,2,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0071,STDY-TDXD-BC-P3,Valencia Cancer Trial Site,ES,large_regional_hospital,True,61,True,True,True,True,False,1,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0072,STDY-TDXD-BC-P3,Rome Academic Cancer Center,IT,academic_cancer_center,True,83,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0073,STDY-TDXD-BC-P3,Edinburgh Cancer Trials Unit 1,GB,large_regional_hospital,True,72,True,False,True,True,False,3,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0074,STDY-TDXD-BC-P3,Edinburgh Cancer Trials Unit 2,GB,molecular_oncology_unit,True,54,True,True,True,True,False,0,mock_site_master,SRC-MOCK-SPONSOR-OPS
+SITE-0075,STDY-TDXD-BC-P3,Warsaw Oncology Institute,PL,academic_cancer_center,True,55,True,True,True,False,True,5,mock_site_master,SRC-MOCK-SPONSOR-OPS

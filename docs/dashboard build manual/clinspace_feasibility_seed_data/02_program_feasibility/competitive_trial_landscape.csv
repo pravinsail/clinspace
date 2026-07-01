@@ -1,0 +1,43 @@
+study_id,country_code,active_recruiting_competing_trials_mock,estimated_same_site_overlap_count_mock,competition_pressure_score_mock,competition_notes,data_class,source_ids
+STDY-INEST-PDAC-P2,GB,0,4,46,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,CA,1,3,45,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,FR,5,2,72,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,IT,1,0,28,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,JP,3,2,58,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,PL,4,2,54,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,FR,3,1,48,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,NL,5,5,92,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DE,1,0,24,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,JP,2,2,40,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,ES,2,5,68,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,IT,4,2,63,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,US,9,2,97,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,FR,7,1,83,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,IT,6,3,97,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,GB,4,0,49,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,ES,4,0,35,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,AU,8,4,100,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,JP,1,1,21,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,GB,4,2,60,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,AU,3,1,53,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,CA,7,3,96,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,US,5,2,80,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,IT,6,2,84,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,CA,10,0,88,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,ES,9,1,84,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DE,9,1,90,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,JP,6,4,88,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,AU,5,3,74,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,GB,1,2,33,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,GB,5,3,87,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DE,5,2,77,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,CA,1,0,11,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,ES,1,1,22,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,NL,4,1,53,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,US,1,1,31,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,IT,2,2,37,Low direct intervention competition,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,JP,0,2,31,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,GB,2,3,57,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,NL,2,2,43,High overlap in academic cancer centers,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,CA,1,3,49,Competition expected during same recruitment window,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,AU,2,1,45,Moderate overlap; community network can mitigate,derived_mock,SRC-CTGOV-API;SRC-MOCK-SPONSOR-OPS

@@ -1,0 +1,38 @@
+study_id,vendor_id,vendor_name,vendor_type,covered_countries,capability_fit_score_mock,sla_risk_score_mock,handoff_complexity_score_mock,data_class,source_ids
+STDY-INEST-PDAC-P2,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,66,31,38,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,67,28,43,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,90,5,73,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,73,30,82,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,VDR-GEN-A,Genomics Vendor A,tumor_ngs_bioinformatics,US;DE;FR;GB;CA,74,16,47,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,VDR-MFG-A,Personalized Manufacturing Network A,individualized_manufacturing,US;DE,77,18,68,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,63,37,57,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,65,38,39,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,83,28,88,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,60,37,68,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-GEN-A,Genomics Vendor A,tumor_ngs_bioinformatics,US;DE;FR;GB;CA,67,31,52,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,VDR-MFG-A,Personalized Manufacturing Network A,individualized_manufacturing,US;DE,56,39,47,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,74,38,47,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,76,17,59,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,71,31,46,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,68,23,71,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-GEN-A,Genomics Vendor A,tumor_ngs_bioinformatics,US;DE;FR;GB;CA,79,26,45,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,VDR-MFG-A,Personalized Manufacturing Network A,individualized_manufacturing,US;DE,62,35,71,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,57,39,68,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,67,37,68,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,66,35,32,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,57,42,60,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-GEN-A,Genomics Vendor A,tumor_ngs_bioinformatics,US;DE;FR;GB;CA,76,21,46,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,VDR-MFG-A,Personalized Manufacturing Network A,individualized_manufacturing,US;DE,68,29,35,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,73,17,23,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,67,44,42,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,65,31,36,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,84,18,33,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,82,18,43,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,79,19,81,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,49,43,48,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,79,19,56,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,VDR-MFG-A,Personalized Manufacturing Network A,individualized_manufacturing,US;DE,65,36,50,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,VDR-CRO-A,Global CRO A,full_service_cro,US;DE;FR;ES;IT;GB;PL;CA;AU;JP,74,36,39,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,VDR-LAB-A,Central Lab A,central_lab,US;DE;FR;ES;IT;GB;CA;AU,85,21,45,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,VDR-IMG-A,Imaging Vendor A,central_imaging,US;DE;FR;ES;GB;CA;JP,77,25,35,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,VDR-DCT-A,DCT Vendor A,dct_services,US;DE;GB;CA;AU,69,42,35,mock_operational,SRC-MOCK-SPONSOR-OPS

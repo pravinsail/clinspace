@@ -1,0 +1,9 @@
+source_system,raw_status,status_standardized
+clinicaltrials_gov,RECRUITING,active
+clinicaltrials_gov,NOT_YET_RECRUITING,active
+clinicaltrials_gov,ENROLLING_BY_INVITATION,active
+clinicaltrials_gov,ACTIVE_NOT_RECRUITING,active
+clinicaltrials_gov,COMPLETED,completed
+clinicaltrials_gov,SUSPENDED,stopped
+clinicaltrials_gov,TERMINATED,stopped
+clinicaltrials_gov,WITHDRAWN,stopped

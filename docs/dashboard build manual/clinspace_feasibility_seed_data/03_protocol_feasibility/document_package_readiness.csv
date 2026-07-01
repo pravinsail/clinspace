@@ -1,0 +1,83 @@
+study_id,document_id,document_name,required_before_protocol_feasibility_flag,status_mock,version_mock,owner_function_mock,days_until_expected_approval_mock,data_class,source_ids
+STDY-INEST-PDAC-P2,DOC-L9TQVD,Protocol synopsis,True,under_review,v0.2,Vendor Management,70,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-HQIMQO,Full protocol,True,under_review,v0.2,Data Management,54,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-J8YRDD,Investigator brochure,False,draft,v0.7,Clinical Operations,47,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-UVULEM,Lab manual,True,approved,v1.0,Regulatory,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-P6BKLD,Pharmacy manual,True,approved,v1.0,Imaging Vendor,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-XID4N1,Imaging manual,False,draft,v0.4,Vendor Management,54,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-93WXA7,Draft informed consent form,False,approved,v1.0,Vendor Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-BJ17MG,Draft budget template,True,under_review,v0.3,Imaging Vendor,51,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-08DTNQ,Draft CRF/eCRF specification,True,not_started,v0.3,Data Management,39,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-1UDBFW,Data transfer specification,False,under_review,v0.2,Data Management,56,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-RPJ1EP,Vendor statement of work,False,under_review,v0.5,Regulatory,75,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DOC-YBOVAK,Risk management / CTQ plan,False,draft,v0.4,Vendor Management,17,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-KERPET,Protocol synopsis,True,under_review,v0.4,Imaging Vendor,71,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-3C5BA7,Full protocol,True,approved,v1.0,Vendor Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-POXKO8,Investigator brochure,False,draft,v0.3,Vendor Management,58,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-7D4IVS,Lab manual,True,approved,v1.0,Central Lab,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-0H2CWT,Pharmacy manual,True,approved,v1.0,Clinical Science,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-M033IF,Draft informed consent form,False,approved,v1.0,Clinical Science,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-F1C8WQ,Draft budget template,True,draft,v0.8,Regulatory,72,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-9L8LPQ,Draft CRF/eCRF specification,True,under_review,v0.5,Vendor Management,35,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-MCQBNK,Data transfer specification,False,under_review,v0.2,Imaging Vendor,64,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-U80B6U,Vendor statement of work,False,draft,v0.4,Data Management,60,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DOC-8Q349D,Risk management / CTQ plan,False,under_review,v0.3,Clinical Operations,31,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-9SVN7N,Protocol synopsis,True,under_review,v0.6,Regulatory,6,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-XCDYK0,Full protocol,True,approved,v1.0,Regulatory,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-VFCX7L,Investigator brochure,False,approved,v1.0,Regulatory,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-OV7LN2,Lab manual,True,under_review,v0.3,Regulatory,67,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-YSAL8M,Pharmacy manual,True,not_started,v0.8,Clinical Science,28,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-FK2ST0,Imaging manual,False,approved,v1.0,Imaging Vendor,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-M1ENF3,Draft informed consent form,False,not_started,v0.3,Regulatory,56,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-NZ8V12,Draft budget template,True,not_started,v0.4,Imaging Vendor,30,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-3Q4N89,Draft CRF/eCRF specification,True,draft,v0.8,Vendor Management,36,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-SPFHV5,Data transfer specification,False,under_review,v0.1,Regulatory,61,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-TD44K1,Vendor statement of work,False,approved,v1.0,Data Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DOC-S3D635,Risk management / CTQ plan,False,draft,v0.1,Central Lab,6,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-NNCILD,Protocol synopsis,True,draft,v0.6,Vendor Management,18,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-K3ZEZQ,Full protocol,True,draft,v0.1,Clinical Operations,2,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-4T0SEK,Investigator brochure,False,draft,v0.5,Clinical Operations,6,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-XWC4RT,Lab manual,True,draft,v0.9,Imaging Vendor,30,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-KAMUGY,Pharmacy manual,True,under_review,v0.9,Data Management,8,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-T2SA5B,Imaging manual,False,approved,v1.0,Central Lab,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-JA2M0W,Draft informed consent form,False,approved,v1.0,Vendor Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-1EMMX3,Draft budget template,True,under_review,v0.8,Regulatory,61,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-3C1QKB,Draft CRF/eCRF specification,True,under_review,v0.4,Clinical Operations,40,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-S9TJ1G,Data transfer specification,False,approved,v1.0,Data Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-BXJ2PO,Vendor statement of work,False,approved,v1.0,Central Lab,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DOC-N9RR7S,Risk management / CTQ plan,False,approved,v1.0,Vendor Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-PP9GKD,Protocol synopsis,True,not_started,v0.6,Regulatory,37,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-VPYMB5,Full protocol,True,draft,v0.6,Imaging Vendor,55,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-98CWN2,Investigator brochure,False,draft,v0.3,Clinical Operations,18,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-YPEIXN,Lab manual,True,approved,v1.0,Imaging Vendor,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-FQNPCE,Pharmacy manual,True,not_started,v0.6,Central Lab,40,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-IE0RNU,Imaging manual,False,under_review,v0.5,Vendor Management,33,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-HWY9HE,Draft informed consent form,False,under_review,v0.2,Central Lab,22,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-QDY4LM,Draft budget template,True,approved,v1.0,Clinical Operations,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-KKFZZG,Draft CRF/eCRF specification,True,under_review,v0.6,Imaging Vendor,28,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-HE2ATN,Data transfer specification,False,draft,v0.9,Clinical Science,11,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-OZROOU,Vendor statement of work,False,not_started,v0.3,Data Management,9,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DOC-YM52XG,Risk management / CTQ plan,False,draft,v0.3,Central Lab,64,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-BEFFLZ,Protocol synopsis,True,approved,v1.0,Data Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-SKCH8J,Full protocol,True,approved,v1.0,Regulatory,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-TSG7FX,Investigator brochure,False,draft,v0.6,Vendor Management,72,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-5C81JH,Lab manual,True,not_started,v0.7,Imaging Vendor,3,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-WK8R2Y,Pharmacy manual,True,draft,v0.5,Central Lab,9,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-FOQMF5,Draft informed consent form,False,under_review,v0.6,Regulatory,44,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-ENULQJ,Draft budget template,True,approved,v1.0,Clinical Science,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-B85P86,Draft CRF/eCRF specification,True,draft,v0.6,Imaging Vendor,40,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-F9Q5RD,Data transfer specification,False,draft,v0.7,Imaging Vendor,58,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-HMBR5X,Vendor statement of work,False,approved,v1.0,Central Lab,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DOC-ADEJNO,Risk management / CTQ plan,False,draft,v0.1,Central Lab,6,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-HTCS1K,Protocol synopsis,True,under_review,v0.2,Clinical Science,12,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-2M71HS,Full protocol,True,draft,v0.9,Clinical Operations,5,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-Z2SF6F,Investigator brochure,False,not_started,v0.6,Clinical Science,50,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-0KM3TZ,Lab manual,True,approved,v1.0,Data Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-ALDOL6,Pharmacy manual,True,draft,v0.1,Imaging Vendor,60,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-X8UIBR,Imaging manual,False,draft,v0.9,Regulatory,48,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-YB8DAL,Draft informed consent form,False,draft,v0.3,Central Lab,26,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-1750CE,Draft budget template,True,draft,v0.4,Imaging Vendor,41,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-RN8QTT,Draft CRF/eCRF specification,True,approved,v1.0,Regulatory,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-ZXYVGI,Data transfer specification,False,under_review,v0.9,Data Management,28,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-91ZYRR,Vendor statement of work,False,approved,v1.0,Imaging Vendor,0,mock_document_control,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DOC-2JEYN9,Risk management / CTQ plan,False,approved,v1.0,Vendor Management,0,mock_document_control,SRC-MOCK-SPONSOR-OPS

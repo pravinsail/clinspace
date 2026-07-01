@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: normalization_issues
+    columns:
+      - name: issue_id
+        tests:
+          - not_null
+          - unique
+      - name: issue_code
+        tests:
+          - not_null
+      - name: severity
+        tests:
+          - not_null
+
+  - name: issue_summary
+    columns:
+      - name: issue_count
+        tests:
+          - not_null

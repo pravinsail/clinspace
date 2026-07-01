@@ -1,0 +1,8 @@
+request_id,program_id,study_id,request_type,request_priority,requested_by_role_mock,intake_status,intake_completeness_pct_mock,target_decision_date_mock,data_class,source_ids
+REQ-0001,PROG-INEST,STDY-INEST-PDAC-P2,initial_study_feasibility,medium,Clinical Program Lead,triaged,68,2026-07-22,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0002,PROG-INEST,STDY-INEST-CRC-P2,initial_study_feasibility,medium,Clinical Program Lead,triaged,87,2026-07-23,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0003,PROG-INEST,STDY-INEST-MEL-P2,initial_study_feasibility,high,Feasibility Lead,ready_for_review,92,2026-08-22,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0004,PROG-INEST,STDY-MRNA-MEL-P3,initial_study_feasibility,medium,Portfolio Strategy,submitted,88,2026-05-01,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0005,PROG-IO,STDY-NSCLC-IO-P3,initial_study_feasibility,low,Clinical Program Lead,submitted,97,2026-05-07,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0006,PROG-CELL,STDY-CART-MM-P12,initial_study_feasibility,medium,Clinical Program Lead,in_assessment,98,2026-07-05,mock_workflow,SRC-MOCK-SPONSOR-OPS
+REQ-0007,PROG-ADC,STDY-TDXD-BC-P3,initial_study_feasibility,high,Feasibility Lead,triaged,89,2026-05-12,mock_workflow,SRC-MOCK-SPONSOR-OPS

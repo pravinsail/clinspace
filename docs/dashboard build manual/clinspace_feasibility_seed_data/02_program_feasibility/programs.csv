@@ -1,0 +1,5 @@
+program_id,program_name,program_type,operating_model_notes
+PROG-INEST,Individualized neoantigen immunotherapy portfolio,Personalized/individualized oncology,BNT122/iNeST-style operational model
+PROG-IO,Immuno-oncology portfolio,Checkpoint inhibitor combinations,Standard global oncology model
+PROG-ADC,ADC oncology portfolio,Antibody-drug conjugates,Central imaging/lab plus standard IMP logistics
+PROG-CELL,Cell therapy oncology portfolio,Autologous cell therapy,"Apheresis, manufacturing slots, release logistics"

@@ -1,0 +1,10 @@
+rule_id,scope_type,rule_expression_pseudocode,blocker_type,rule_description,recommended_action
+RULE-HARD-001,site,has_pharmacy_capacity_mock = false,Hard blocker,Site cannot manage IMP storage/preparation,not_selected_unless_mitigated
+RULE-HARD-002,site,requires_leukapheresis = true AND has_apheresis_capability_mock = false,Hard blocker,Cell therapy study requires apheresis capability,not_selected
+RULE-COND-001,site,recruitment_feasibility_ratio_mock < 0.7,Conditional blocker,Patient pool insufficient vs required monthly recruitment,backup_or_mitigate
+RULE-COND-002,site,expected_contract_cycle_days_mock > 120,Conditional blocker,Contract cycle threatens activation timeline,mitigation_required
+RULE-EVD-001,site,patient_pool_evidence_confidence_score_mock < 50,Evidence blocker,Patient pool estimate not evidence-backed,clarification_required
+RULE-QUAL-001,site,prior_major_audit_findings_mock >= 2,Quality blocker,Prior major findings require QA review,qa_review_required
+RULE-PROT-001,study,protocol_complexity_score_mock > 80,Protocol risk,High protocol burden and CTQ risk,study_team_review
+RULE-DOC-001,study,document_package_readiness_score_mock < 60,Document gate,Protocol package not mature enough,hold_protocol_feasibility
+RULE-IND-001,study,requires_on_demand_manufacturing = true AND personalized_manufacturing readiness < 65,Individualized therapy blocker,Manufacturing/logistics not ready,mitigation_required

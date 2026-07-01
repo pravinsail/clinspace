@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: int_studies
+    columns:
+      - name: source_study_id
+        tests:
+          - not_null
+          - unique
+
+  - name: int_study_sites
+    columns:
+      - name: nct_id
+        tests:
+          - not_null

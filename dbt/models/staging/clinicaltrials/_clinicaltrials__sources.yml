@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: clinspace
+    schema: clinspace
+    tables:
+      - name: stg_ctgov_studies
+      - name: stg_ctgov_locations

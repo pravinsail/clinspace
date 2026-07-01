@@ -1,0 +1,28 @@
+name: clinspace
+version: 1.0.0
+config-version: 2
+
+profile: clinspace
+
+model-paths:
+  - models
+seed-paths:
+  - seeds
+test-paths:
+  - tests
+
+models:
+  clinspace:
+    +materialized: view
+    staging:
+      +schema: staging
+    intermediate:
+      +schema: intermediate
+      +materialized: view
+    marts:
+      +schema: marts
+      +materialized: table
+
+seeds:
+  clinspace:
+    +schema: reference

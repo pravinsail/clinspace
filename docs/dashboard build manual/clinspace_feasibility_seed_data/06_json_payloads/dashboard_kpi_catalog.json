@@ -1,0 +1,96 @@
+{
+  "executive_cockpit": [
+    {
+      "kpi": "overall_feasibility_score",
+      "source_table": "05_controls/feasibility_scores.csv",
+      "level": "study/site",
+      "visual": "RAG scorecard + trend"
+    },
+    {
+      "kpi": "confidence_score",
+      "source_table": "05_controls/feasibility_scores.csv",
+      "level": "study/site",
+      "visual": "confidence badge + evidence drawer"
+    },
+    {
+      "kpi": "critical_blockers_open",
+      "source_table": "05_controls/blockers.csv",
+      "level": "study/site",
+      "visual": "blocker severity list"
+    },
+    {
+      "kpi": "enrollment_forecast_vs_target",
+      "source_table": "04_site_feasibility/site_patient_pool.csv",
+      "level": "site/study",
+      "visual": "forecast bar + waterfall"
+    },
+    {
+      "kpi": "startup_readiness_score",
+      "source_table": "04_site_feasibility/site_startup_readiness.csv",
+      "level": "site",
+      "visual": "Gantt + RAG table"
+    },
+    {
+      "kpi": "document_package_readiness",
+      "source_table": "03_protocol_feasibility/document_package_readiness.csv",
+      "level": "study",
+      "visual": "document gate matrix"
+    }
+  ],
+  "program_feasibility": [
+    {
+      "kpi": "country_feasibility_score",
+      "source_table": "02_program_feasibility/country_feasibility.csv",
+      "visual": "country heatmap + ranked table"
+    },
+    {
+      "kpi": "patient_epidemiology_fit_score",
+      "source_table": "02_program_feasibility/country_feasibility.csv",
+      "visual": "patient density map"
+    },
+    {
+      "kpi": "competitive_trial_pressure_score",
+      "source_table": "02_program_feasibility/competitive_trial_landscape.csv",
+      "visual": "competition bubble map"
+    }
+  ],
+  "protocol_feasibility": [
+    {
+      "kpi": "protocol_complexity_score",
+      "source_table": "03_protocol_feasibility/protocol_assessment.csv",
+      "visual": "protocol risk radar"
+    },
+    {
+      "kpi": "eligibility_restrictiveness_score",
+      "source_table": "03_protocol_feasibility/eligibility_criteria.csv",
+      "visual": "eligibility waterfall"
+    },
+    {
+      "kpi": "operational_model_readiness_score",
+      "source_table": "03_protocol_feasibility/operational_model_readiness.csv",
+      "visual": "dependency readiness matrix"
+    }
+  ],
+  "site_feasibility": [
+    {
+      "kpi": "site_ranking",
+      "source_table": "05_controls/feasibility_scores.csv",
+      "visual": "sortable site ranking table"
+    },
+    {
+      "kpi": "patient_pool_evidence_confidence",
+      "source_table": "04_site_feasibility/site_patient_pool.csv",
+      "visual": "evidence-backed recruitment forecast"
+    },
+    {
+      "kpi": "historical_quality_score",
+      "source_table": "04_site_feasibility/site_quality_history.csv",
+      "visual": "quality trend/risk matrix"
+    },
+    {
+      "kpi": "financial_contracting_feasibility_score",
+      "source_table": "04_site_feasibility/site_financial_contracting.csv",
+      "visual": "budget variance + contract cycle chart"
+    }
+  ]
+}

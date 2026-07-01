@@ -1,0 +1,37 @@
+{
+  "study_id": "STDY-INEST-PDAC-P2",
+  "public_anchor": {
+    "nct_id": "NCT05968326",
+    "registry_url": "https://clinicaltrials.gov/study/NCT05968326"
+  },
+  "decision_summary": {
+    "overall_score": 62.7,
+    "confidence_score": 74.2,
+    "recommendation": "proceed_with_mitigation",
+    "critical_decision_questions": [
+      "Can selected sites support tumor tissue sequencing and patient-specific manufacturing handoffs?",
+      "Is the adjuvant treatment window compatible with NGS, neoantigen selection, release and site dosing?",
+      "Are patient-pool claims evidence-backed beyond investigator estimate?"
+    ]
+  },
+  "dashboard_cards": {
+    "country_shortlist": [
+      "US",
+      "DE",
+      "FR",
+      "GB",
+      "CA"
+    ],
+    "risk_domains": [
+      "individualized manufacturing",
+      "tumor NGS logistics",
+      "document readiness",
+      "patient pool confidence"
+    ],
+    "handoff_targets": [
+      "CTMS",
+      "Study Startup",
+      "eTMF"
+    ]
+  }
+}

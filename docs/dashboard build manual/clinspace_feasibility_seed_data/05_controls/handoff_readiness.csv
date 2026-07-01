@@ -1,0 +1,85 @@
+handoff_id,study_id,handoff_item,target_system_or_process,handoff_status_mock,owner_role_mock,expected_transfer_date_mock,data_class,source_ids
+HND-WITPBD7X,STDY-INEST-PDAC-P2,Final feasibility recommendation,Feasibility Archive,transferred,Startup Lead,2026-07-09,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-9K499NR0,STDY-INEST-PDAC-P2,Selected site list,Study Startup,transferred,TMF Owner,2026-05-01,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-LZ57V4ND,STDY-INEST-PDAC-P2,Backup site list,Study Startup,transferred,CTMS Data Steward,2026-06-11,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-GH2IJ4TT,STDY-INEST-PDAC-P2,Country recommendation,Study Startup,transferred,Feasibility Lead,2026-07-18,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-5T6XDO7L,STDY-INEST-PDAC-P2,Blocker mitigation plan,Feasibility Archive,transferred,TMF Owner,2026-05-22,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-0ED8A6B3,STDY-INEST-PDAC-P2,Evidence register export,Feasibility Archive,in_progress,TMF Owner,2026-07-04,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-VU2CGXU5,STDY-INEST-PDAC-P2,Questionnaire package,Feasibility Archive,in_progress,Feasibility Lead,2026-06-07,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-E03YIOY5,STDY-INEST-PDAC-P2,Qualification call notes,Feasibility Archive,ready,Clinical Operations,2026-07-25,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-RIPWN3KE,STDY-INEST-PDAC-P2,Budget/contract risk notes,Feasibility Archive,transferred,Clinical Operations,2026-06-19,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-4EPXR9OG,STDY-INEST-PDAC-P2,CTMS country/site setup payload,CTMS,not_started,CTMS Data Steward,2026-07-05,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-U8IZIIBC,STDY-INEST-PDAC-P2,eTMF artifact filing package,eTMF,ready,TMF Owner,2026-05-07,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-EAHDZOMQ,STDY-INEST-PDAC-P2,Startup handoff checklist,Study Startup,in_progress,Startup Lead,2026-07-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-54XR8PJP,STDY-INEST-CRC-P2,Final feasibility recommendation,Feasibility Archive,in_progress,Startup Lead,2026-05-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-CQKO5FKP,STDY-INEST-CRC-P2,Selected site list,Study Startup,transferred,Feasibility Lead,2026-06-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-CQKIH548,STDY-INEST-CRC-P2,Backup site list,Study Startup,ready,CTMS Data Steward,2026-05-16,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-6AIRH8S7,STDY-INEST-CRC-P2,Country recommendation,Study Startup,in_progress,Feasibility Lead,2026-06-24,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-JD5SLOC8,STDY-INEST-CRC-P2,Blocker mitigation plan,Feasibility Archive,in_progress,Feasibility Lead,2026-05-10,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-I874U77W,STDY-INEST-CRC-P2,Evidence register export,Feasibility Archive,in_progress,Clinical Operations,2026-05-05,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-LYTUAGDL,STDY-INEST-CRC-P2,Questionnaire package,Feasibility Archive,transferred,TMF Owner,2026-06-23,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-VWY8UMNW,STDY-INEST-CRC-P2,Qualification call notes,Feasibility Archive,transferred,Startup Lead,2026-06-02,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-M1TRPUYD,STDY-INEST-CRC-P2,Budget/contract risk notes,Feasibility Archive,transferred,Startup Lead,2026-05-14,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-O9CY9PE0,STDY-INEST-CRC-P2,CTMS country/site setup payload,CTMS,not_started,Startup Lead,2026-06-04,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-VEKVQHMI,STDY-INEST-CRC-P2,eTMF artifact filing package,eTMF,not_started,Feasibility Lead,2026-05-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-V07IRJG1,STDY-INEST-CRC-P2,Startup handoff checklist,Study Startup,in_progress,Feasibility Lead,2026-06-27,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-F09UYG3I,STDY-INEST-MEL-P2,Final feasibility recommendation,Feasibility Archive,ready,Feasibility Lead,2026-07-06,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-HEQXIEE6,STDY-INEST-MEL-P2,Selected site list,Study Startup,in_progress,Startup Lead,2026-06-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-14PY4FNG,STDY-INEST-MEL-P2,Backup site list,Study Startup,ready,Feasibility Lead,2026-07-06,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-6D1HFDI3,STDY-INEST-MEL-P2,Country recommendation,Study Startup,ready,CTMS Data Steward,2026-07-17,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-5T6V8VLQ,STDY-INEST-MEL-P2,Blocker mitigation plan,Feasibility Archive,ready,Clinical Operations,2026-07-22,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-8PV2KJH0,STDY-INEST-MEL-P2,Evidence register export,Feasibility Archive,ready,Feasibility Lead,2026-05-13,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-1QDU2EB0,STDY-INEST-MEL-P2,Questionnaire package,Feasibility Archive,in_progress,Clinical Operations,2026-05-18,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-6U0ESTIE,STDY-INEST-MEL-P2,Qualification call notes,Feasibility Archive,ready,Feasibility Lead,2026-07-28,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-5ITMTJLE,STDY-INEST-MEL-P2,Budget/contract risk notes,Feasibility Archive,ready,Startup Lead,2026-05-14,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-F2ZDFPPW,STDY-INEST-MEL-P2,CTMS country/site setup payload,CTMS,ready,Feasibility Lead,2026-07-25,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-J4B121Y5,STDY-INEST-MEL-P2,eTMF artifact filing package,eTMF,not_started,Feasibility Lead,2026-05-11,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-0WCYR2P6,STDY-INEST-MEL-P2,Startup handoff checklist,Study Startup,in_progress,CTMS Data Steward,2026-05-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-TFYTKS1F,STDY-MRNA-MEL-P3,Final feasibility recommendation,Feasibility Archive,in_progress,CTMS Data Steward,2026-07-20,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-LQSQBBX5,STDY-MRNA-MEL-P3,Selected site list,Study Startup,transferred,TMF Owner,2026-06-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-NSTOUIFJ,STDY-MRNA-MEL-P3,Backup site list,Study Startup,in_progress,Startup Lead,2026-06-12,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-N32NBZWB,STDY-MRNA-MEL-P3,Country recommendation,Study Startup,ready,Startup Lead,2026-05-14,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-WQM91284,STDY-MRNA-MEL-P3,Blocker mitigation plan,Feasibility Archive,ready,Clinical Operations,2026-05-05,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-JBEO4EUT,STDY-MRNA-MEL-P3,Evidence register export,Feasibility Archive,not_started,Feasibility Lead,2026-06-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-8XTR5IGZ,STDY-MRNA-MEL-P3,Questionnaire package,Feasibility Archive,ready,Startup Lead,2026-07-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-JFCZWKGU,STDY-MRNA-MEL-P3,Qualification call notes,Feasibility Archive,not_started,CTMS Data Steward,2026-06-10,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-IPZN0THL,STDY-MRNA-MEL-P3,Budget/contract risk notes,Feasibility Archive,in_progress,CTMS Data Steward,2026-05-15,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-K9OM115B,STDY-MRNA-MEL-P3,CTMS country/site setup payload,CTMS,ready,TMF Owner,2026-05-24,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-YK86ADNO,STDY-MRNA-MEL-P3,eTMF artifact filing package,eTMF,in_progress,CTMS Data Steward,2026-06-17,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-3S710NUS,STDY-MRNA-MEL-P3,Startup handoff checklist,Study Startup,ready,Startup Lead,2026-06-11,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-1M3JLZOH,STDY-NSCLC-IO-P3,Final feasibility recommendation,Feasibility Archive,in_progress,Startup Lead,2026-05-03,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-VSZ2TVHV,STDY-NSCLC-IO-P3,Selected site list,Study Startup,not_started,Startup Lead,2026-06-07,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-X9BOBCD1,STDY-NSCLC-IO-P3,Backup site list,Study Startup,in_progress,Clinical Operations,2026-06-25,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-9D842ZSA,STDY-NSCLC-IO-P3,Country recommendation,Study Startup,transferred,Startup Lead,2026-05-27,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-3VMOT4SA,STDY-NSCLC-IO-P3,Blocker mitigation plan,Feasibility Archive,not_started,TMF Owner,2026-06-16,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-R03V8675,STDY-NSCLC-IO-P3,Evidence register export,Feasibility Archive,ready,Startup Lead,2026-06-12,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-M5CV35XU,STDY-NSCLC-IO-P3,Questionnaire package,Feasibility Archive,ready,Feasibility Lead,2026-07-10,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-OR4V1OG0,STDY-NSCLC-IO-P3,Qualification call notes,Feasibility Archive,in_progress,Startup Lead,2026-07-20,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-CQMPD7Z4,STDY-NSCLC-IO-P3,Budget/contract risk notes,Feasibility Archive,ready,CTMS Data Steward,2026-05-17,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-BNA2I7P8,STDY-NSCLC-IO-P3,CTMS country/site setup payload,CTMS,ready,Feasibility Lead,2026-07-23,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-P4775B5N,STDY-NSCLC-IO-P3,eTMF artifact filing package,eTMF,ready,TMF Owner,2026-07-03,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-1NYC7H81,STDY-NSCLC-IO-P3,Startup handoff checklist,Study Startup,transferred,CTMS Data Steward,2026-06-12,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-K8EKT292,STDY-CART-MM-P12,Final feasibility recommendation,Feasibility Archive,transferred,CTMS Data Steward,2026-06-08,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-YT6EBIN0,STDY-CART-MM-P12,Selected site list,Study Startup,ready,Feasibility Lead,2026-05-22,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-YA3S9UCK,STDY-CART-MM-P12,Backup site list,Study Startup,in_progress,Clinical Operations,2026-05-01,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-QJ3OVU7P,STDY-CART-MM-P12,Country recommendation,Study Startup,ready,Clinical Operations,2026-07-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-2KTVV0Y9,STDY-CART-MM-P12,Blocker mitigation plan,Feasibility Archive,in_progress,TMF Owner,2026-05-17,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-TNN8ILDA,STDY-CART-MM-P12,Evidence register export,Feasibility Archive,in_progress,Clinical Operations,2026-06-19,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-9HGGG23K,STDY-CART-MM-P12,Questionnaire package,Feasibility Archive,ready,Startup Lead,2026-06-13,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-8BWAUFXQ,STDY-CART-MM-P12,Qualification call notes,Feasibility Archive,ready,TMF Owner,2026-05-21,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-0L70SHYV,STDY-CART-MM-P12,Budget/contract risk notes,Feasibility Archive,ready,CTMS Data Steward,2026-07-08,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-XUA3KAMO,STDY-CART-MM-P12,CTMS country/site setup payload,CTMS,in_progress,Feasibility Lead,2026-05-23,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-B22O1TFX,STDY-CART-MM-P12,eTMF artifact filing package,eTMF,in_progress,Feasibility Lead,2026-07-13,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-MW7HU3D3,STDY-CART-MM-P12,Startup handoff checklist,Study Startup,ready,Startup Lead,2026-05-26,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-3F1AYSV6,STDY-TDXD-BC-P3,Final feasibility recommendation,Feasibility Archive,transferred,TMF Owner,2026-05-02,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-9NHCGW33,STDY-TDXD-BC-P3,Selected site list,Study Startup,not_started,Feasibility Lead,2026-05-03,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-CXCWC0BO,STDY-TDXD-BC-P3,Backup site list,Study Startup,in_progress,Startup Lead,2026-07-17,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-UPOF0HKA,STDY-TDXD-BC-P3,Country recommendation,Study Startup,in_progress,TMF Owner,2026-06-15,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-OC7501OE,STDY-TDXD-BC-P3,Blocker mitigation plan,Feasibility Archive,ready,Startup Lead,2026-06-01,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-D503779U,STDY-TDXD-BC-P3,Evidence register export,Feasibility Archive,ready,Clinical Operations,2026-05-25,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-A7YJ8HQD,STDY-TDXD-BC-P3,Questionnaire package,Feasibility Archive,transferred,Startup Lead,2026-06-12,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-GM8DTCA4,STDY-TDXD-BC-P3,Qualification call notes,Feasibility Archive,ready,Startup Lead,2026-07-04,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-FNHP39LQ,STDY-TDXD-BC-P3,Budget/contract risk notes,Feasibility Archive,not_started,Clinical Operations,2026-07-12,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-Q6TLV0GU,STDY-TDXD-BC-P3,CTMS country/site setup payload,CTMS,not_started,Feasibility Lead,2026-05-28,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-9DJ9IHJD,STDY-TDXD-BC-P3,eTMF artifact filing package,eTMF,in_progress,TMF Owner,2026-07-04,mock_handoff,SRC-MOCK-SPONSOR-OPS
+HND-60RS6C4X,STDY-TDXD-BC-P3,Startup handoff checklist,Study Startup,transferred,TMF Owner,2026-07-18,mock_handoff,SRC-MOCK-SPONSOR-OPS

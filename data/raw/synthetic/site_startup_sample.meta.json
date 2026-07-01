@@ -1,0 +1,22 @@
+{
+  "content_type": "text/csv",
+  "payload_hash": null,
+  "record_count_estimate": 5,
+  "schema_preview": {
+    "columns": [
+      "study_id",
+      "country_code",
+      "site_name",
+      "startup_days",
+      "irb_days",
+      "contract_days",
+      "responsiveness_score",
+      "monthly_enrollment_velocity",
+      "screen_fail_rate",
+      "dropout_rate"
+    ]
+  },
+  "source_name": "site_startup_sample",
+  "source_type": "synthetic_ops_file",
+  "storage_path": "data/raw/synthetic/site_startup_sample.csv"
+}

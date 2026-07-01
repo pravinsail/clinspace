@@ -1,0 +1,6 @@
+study_id,country_code,site_name,startup_days,irb_days,contract_days,responsiveness_score,monthly_enrollment_velocity,screen_fail_rate,dropout_rate
+NCT-SYN-001,DE,Charite Berlin,82,28,31,0.81,3.2,0.24,0.08
+NCT-SYN-001,FR,Hopital Saint-Louis,96,35,34,0.76,2.7,0.29,0.10
+NCT-SYN-001,ES,Hospital Clinic Barcelona,74,22,29,0.85,3.5,0.21,0.07
+NCT-SYN-002,US,Mayo Clinic Phoenix,68,18,27,0.88,4.1,0.19,0.06
+NCT-SYN-002,GB,University College London Hospital,91,33,30,0.79,3.0,0.25,0.09

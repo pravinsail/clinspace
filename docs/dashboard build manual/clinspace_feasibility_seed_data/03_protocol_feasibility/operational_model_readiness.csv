@@ -1,0 +1,71 @@
+study_id,operational_domain,required_flag,readiness_score_mock,primary_risk_mock,evidence_required_mock,data_class,source_ids
+STDY-INEST-PDAC-P2,central_lab,True,77,Manual handoff risk,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,local_lab,True,98,SLA not confirmed,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,imaging,True,69,Country coverage incomplete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,pharmacy,True,98,Vendor contract pending,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,IMP_storage,True,87,SLA not confirmed,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,sample_logistics,True,70,Vendor contract pending,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,DCT/ePRO,True,86,Training not complete,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,IRT_randomization,True,91,SLA not confirmed,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,tumor_NGS,True,70,Manual handoff risk,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,bioinformatics,True,40,Data transfer spec missing,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-PDAC-P2,personalized_manufacturing,True,51,Training not complete,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,central_lab,True,74,Training not complete,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,local_lab,True,76,Data transfer spec missing,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,imaging,True,86,SLA not confirmed,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,pharmacy,True,80,Vendor contract pending,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,IMP_storage,True,59,Training not complete,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,sample_logistics,True,83,Manual handoff risk,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,DCT/ePRO,True,86,Data transfer spec missing,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,IRT_randomization,True,85,Country coverage incomplete,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,tumor_NGS,True,77,SLA not confirmed,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,bioinformatics,True,73,Manual handoff risk,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-CRC-P2,personalized_manufacturing,True,68,Data transfer spec missing,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,central_lab,True,77,Training not complete,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,local_lab,True,54,Manual handoff risk,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,imaging,True,84,SLA not confirmed,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,pharmacy,True,80,Country coverage incomplete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,IMP_storage,True,81,SLA not confirmed,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,sample_logistics,True,60,Data transfer spec missing,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,DCT/ePRO,True,62,Data transfer spec missing,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,IRT_randomization,True,92,Training not complete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,tumor_NGS,True,61,Vendor contract pending,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,bioinformatics,True,71,Country coverage incomplete,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-INEST-MEL-P2,personalized_manufacturing,True,62,Training not complete,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,central_lab,True,78,Vendor contract pending,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,local_lab,True,91,Country coverage incomplete,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,imaging,True,70,Country coverage incomplete,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,pharmacy,True,79,Manual handoff risk,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,IMP_storage,True,71,Training not complete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,sample_logistics,True,71,Manual handoff risk,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,DCT/ePRO,True,73,Country coverage incomplete,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,IRT_randomization,True,81,Manual handoff risk,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,tumor_NGS,True,55,Vendor contract pending,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,bioinformatics,True,79,Vendor contract pending,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-MRNA-MEL-P3,personalized_manufacturing,True,49,Vendor contract pending,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,central_lab,True,75,Country coverage incomplete,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,local_lab,True,71,Manual handoff risk,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,imaging,True,98,Country coverage incomplete,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,pharmacy,True,80,Vendor contract pending,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,IMP_storage,True,92,Data transfer spec missing,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,sample_logistics,True,57,Training not complete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,DCT/ePRO,True,81,Data transfer spec missing,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-NSCLC-IO-P3,IRT_randomization,True,90,SLA not confirmed,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,central_lab,True,79,Manual handoff risk,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,local_lab,True,92,Training not complete,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,imaging,True,70,SLA not confirmed,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,pharmacy,True,97,Country coverage incomplete,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,IMP_storage,True,98,Vendor contract pending,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,sample_logistics,True,72,Data transfer spec missing,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,DCT/ePRO,True,71,Manual handoff risk,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,IRT_randomization,True,98,Data transfer spec missing,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,personalized_manufacturing,True,84,Vendor contract pending,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-CART-MM-P12,apheresis,True,54,SLA not confirmed,SLA document,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,central_lab,True,72,Data transfer spec missing,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,local_lab,True,74,SLA not confirmed,pharmacy manual,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,imaging,True,59,SLA not confirmed,vendor capability statement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,pharmacy,True,65,Vendor contract pending,service agreement,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,IMP_storage,True,63,Training not complete,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,sample_logistics,True,67,Vendor contract pending,lab manual draft,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,DCT/ePRO,True,77,Manual handoff risk,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS
+STDY-TDXD-BC-P3,IRT_randomization,True,81,Data transfer spec missing,data transfer specification,mock_operational,SRC-MOCK-SPONSOR-OPS

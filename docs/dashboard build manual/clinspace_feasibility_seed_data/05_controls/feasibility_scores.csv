@@ -1,0 +1,83 @@
+scope_type,scope_id,study_id,program_id,overall_feasibility_score_mock,confidence_score_mock,score_band,selected_status_recommendation,top_score_driver,data_class,source_ids
+site,SITE-0001,STDY-INEST-PDAC-P2,PROG-INEST,68.7,68.7,amber,backup,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0002,STDY-INEST-PDAC-P2,PROG-INEST,59.8,71.1,amber,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0003,STDY-INEST-PDAC-P2,PROG-INEST,60.8,76.2,amber,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0004,STDY-INEST-PDAC-P2,PROG-INEST,58.4,66.9,amber,not_selected,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0005,STDY-INEST-PDAC-P2,PROG-INEST,65.7,92.8,amber,backup,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0006,STDY-INEST-PDAC-P2,PROG-INEST,61.6,62.8,amber,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0007,STDY-INEST-PDAC-P2,PROG-INEST,52.9,78.5,red,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0008,STDY-INEST-PDAC-P2,PROG-INEST,58.7,63.9,amber,not_selected,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0009,STDY-INEST-PDAC-P2,PROG-INEST,59.9,80.9,amber,not_selected,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0010,STDY-INEST-PDAC-P2,PROG-INEST,70.4,71.0,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0011,STDY-INEST-PDAC-P2,PROG-INEST,70.2,83.6,amber,backup,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0012,STDY-INEST-CRC-P2,PROG-INEST,55.6,72.3,red,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0013,STDY-INEST-CRC-P2,PROG-INEST,65.9,72.3,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0014,STDY-INEST-CRC-P2,PROG-INEST,63.8,91.2,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0015,STDY-INEST-CRC-P2,PROG-INEST,63.4,71.2,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0016,STDY-INEST-CRC-P2,PROG-INEST,64.5,77.3,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0017,STDY-INEST-CRC-P2,PROG-INEST,66.4,82.7,amber,backup,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0018,STDY-INEST-CRC-P2,PROG-INEST,62.2,80.0,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0019,STDY-INEST-CRC-P2,PROG-INEST,74.8,73.5,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0020,STDY-INEST-CRC-P2,PROG-INEST,68.0,85.1,amber,backup,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0021,STDY-INEST-CRC-P2,PROG-INEST,62.5,68.4,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0022,STDY-INEST-CRC-P2,PROG-INEST,56.6,81.8,red,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0023,STDY-INEST-MEL-P2,PROG-INEST,59.2,74.3,amber,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0024,STDY-INEST-MEL-P2,PROG-INEST,68.1,76.0,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0025,STDY-INEST-MEL-P2,PROG-INEST,66.5,90.4,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0026,STDY-INEST-MEL-P2,PROG-INEST,57.4,87.3,red,not_selected,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0027,STDY-INEST-MEL-P2,PROG-INEST,80.8,88.6,green,selected,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0028,STDY-INEST-MEL-P2,PROG-INEST,58.9,71.8,amber,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0029,STDY-INEST-MEL-P2,PROG-INEST,52.8,89.1,red,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0030,STDY-INEST-MEL-P2,PROG-INEST,63.4,60.3,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0031,STDY-INEST-MEL-P2,PROG-INEST,56.4,68.9,red,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0032,STDY-INEST-MEL-P2,PROG-INEST,51.1,72.9,red,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0033,STDY-INEST-MEL-P2,PROG-INEST,61.9,79.0,amber,not_selected,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0034,STDY-MRNA-MEL-P3,PROG-INEST,57.7,73.0,red,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0035,STDY-MRNA-MEL-P3,PROG-INEST,70.2,88.2,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0036,STDY-MRNA-MEL-P3,PROG-INEST,61.2,79.8,amber,not_selected,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0037,STDY-MRNA-MEL-P3,PROG-INEST,61.7,80.5,amber,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0038,STDY-MRNA-MEL-P3,PROG-INEST,61.6,73.7,amber,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0039,STDY-MRNA-MEL-P3,PROG-INEST,62.5,80.2,amber,backup,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0040,STDY-MRNA-MEL-P3,PROG-INEST,69.7,77.0,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0041,STDY-MRNA-MEL-P3,PROG-INEST,63.9,78.9,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0042,STDY-MRNA-MEL-P3,PROG-INEST,64.7,86.5,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0043,STDY-MRNA-MEL-P3,PROG-INEST,65.0,76.6,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0044,STDY-MRNA-MEL-P3,PROG-INEST,61.9,76.5,amber,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0045,STDY-NSCLC-IO-P3,PROG-IO,68.5,67.3,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0046,STDY-NSCLC-IO-P3,PROG-IO,66.5,72.9,amber,backup,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0047,STDY-NSCLC-IO-P3,PROG-IO,62.0,72.0,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0048,STDY-NSCLC-IO-P3,PROG-IO,76.8,74.5,green,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0049,STDY-NSCLC-IO-P3,PROG-IO,74.5,59.6,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0050,STDY-NSCLC-IO-P3,PROG-IO,58.7,68.0,amber,not_selected,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0051,STDY-NSCLC-IO-P3,PROG-IO,56.8,88.9,red,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0052,STDY-NSCLC-IO-P3,PROG-IO,51.3,68.4,red,not_selected,financial contracting,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0053,STDY-NSCLC-IO-P3,PROG-IO,56.4,84.5,red,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0054,STDY-NSCLC-IO-P3,PROG-IO,70.1,75.4,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0055,STDY-NSCLC-IO-P3,PROG-IO,65.2,79.8,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0056,STDY-CART-MM-P12,PROG-CELL,57.2,77.0,red,not_selected,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0057,STDY-CART-MM-P12,PROG-CELL,63.0,94.9,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0058,STDY-CART-MM-P12,PROG-CELL,71.7,65.5,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0059,STDY-CART-MM-P12,PROG-CELL,73.1,81.0,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0060,STDY-CART-MM-P12,PROG-CELL,65.0,79.4,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0061,STDY-CART-MM-P12,PROG-CELL,56.6,74.0,red,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0062,STDY-CART-MM-P12,PROG-CELL,68.0,72.0,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0063,STDY-CART-MM-P12,PROG-CELL,77.5,64.0,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0064,STDY-CART-MM-P12,PROG-CELL,57.2,66.6,red,not_selected,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0065,STDY-TDXD-BC-P3,PROG-ADC,70.3,72.2,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0066,STDY-TDXD-BC-P3,PROG-ADC,77.5,80.4,green,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0067,STDY-TDXD-BC-P3,PROG-ADC,61.3,79.4,amber,not_selected,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0068,STDY-TDXD-BC-P3,PROG-ADC,63.5,78.3,amber,backup,patient pool,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0069,STDY-TDXD-BC-P3,PROG-ADC,61.2,83.8,amber,not_selected,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0070,STDY-TDXD-BC-P3,PROG-ADC,66.5,73.4,amber,backup,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0071,STDY-TDXD-BC-P3,PROG-ADC,66.4,76.8,amber,backup,quality history,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0072,STDY-TDXD-BC-P3,PROG-ADC,68.6,92.6,amber,backup,PI expertise,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0073,STDY-TDXD-BC-P3,PROG-ADC,73.7,89.3,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0074,STDY-TDXD-BC-P3,PROG-ADC,72.8,73.0,amber,backup,startup speed,derived_mock,SRC-MOCK-SPONSOR-OPS
+site,SITE-0075,STDY-TDXD-BC-P3,PROG-ADC,67.0,75.2,amber,backup,capacity,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-INEST-PDAC-P2,STDY-INEST-PDAC-P2,PROG-INEST,62.7,74.2,amber,proceed_with_mitigation,startup readiness,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-INEST-CRC-P2,STDY-INEST-CRC-P2,PROG-INEST,62.0,77.8,amber,proceed_with_mitigation,protocol burden,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-INEST-MEL-P2,STDY-INEST-MEL-P2,PROG-INEST,57.9,78.1,red,redesign_or_reassess,protocol burden,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-MRNA-MEL-P3,STDY-MRNA-MEL-P3,PROG-INEST,62.8,79.2,amber,proceed_with_mitigation,startup readiness,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-NSCLC-IO-P3,STDY-NSCLC-IO-P3,PROG-IO,65.9,73.8,amber,proceed_with_mitigation,operational model,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-CART-MM-P12,STDY-CART-MM-P12,PROG-CELL,63.0,74.9,amber,proceed_with_mitigation,operational model,derived_mock,SRC-MOCK-SPONSOR-OPS
+study,STDY-TDXD-BC-P3,STDY-TDXD-BC-P3,PROG-ADC,70.4,79.5,amber,proceed_with_mitigation,site evidence,derived_mock,SRC-MOCK-SPONSOR-OPS
