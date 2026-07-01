@@ -84,6 +84,6 @@ npm run dev
 
 The app reads live data when `DATABASE_URL` is configured in `apps/web/.env.local`. Otherwise it falls back to mock data.
 
-`DBT_MART_SCHEMA` defaults to `marts`, matching the dbt mart schema configured in `/Users/pravinsail/selfhosted/clinspace/dbt/dbt_project.yml`.
+`DBT_MART_SCHEMA` defaults to `marts`, matching the dbt mart schema configured in `<repo-root>/dbt/dbt_project.yml`.
 
 Workspace and protocol forms surface explicit save, validation, and failure messages for database-backed writes.

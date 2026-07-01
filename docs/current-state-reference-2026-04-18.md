@@ -206,9 +206,9 @@ Current assessment:
 
 ### Persistence and schema ownership
 
-- schema migrations under [supabase/migrations](/Users/pravinsail/selfhosted/clinspace/supabase/migrations)
-- application logic under [apps/web/lib](/Users/pravinsail/selfhosted/clinspace/apps/web/lib)
-- raw and staging artifacts under [data](/Users/pravinsail/selfhosted/clinspace/data)
+- schema migrations under [supabase/migrations](<repo-root>/supabase/migrations)
+- application logic under [apps/web/lib](<repo-root>/apps/web/lib)
+- raw and staging artifacts under [data](<repo-root>/data)
 
 ## Current Repository Function Map
 
@@ -324,12 +324,12 @@ Database contract ownership:
 
 These files should be refreshed because they are behind the repo:
 
-- [README.md](/Users/pravinsail/selfhosted/clinspace/README.md:1)
-- [apps/web/README.md](/Users/pravinsail/selfhosted/clinspace/apps/web/README.md:1)
-- [apps/api/README.md](/Users/pravinsail/selfhosted/clinspace/apps/api/README.md:1)
-- [docs/architecture.md](/Users/pravinsail/selfhosted/clinspace/docs/architecture.md:1)
-- [docs/mvp.md](/Users/pravinsail/selfhosted/clinspace/docs/mvp.md:1)
-- [docs/local-setup.md](/Users/pravinsail/selfhosted/clinspace/docs/local-setup.md:1)
+- [README.md](<repo-root>/README.md:1)
+- [apps/web/README.md](<repo-root>/apps/web/README.md:1)
+- [apps/api/README.md](<repo-root>/apps/api/README.md:1)
+- [docs/architecture.md](<repo-root>/docs/architecture.md:1)
+- [docs/mvp.md](<repo-root>/docs/mvp.md:1)
+- [docs/local-setup.md](<repo-root>/docs/local-setup.md:1)
 
 ### Documentation corrections needed
 

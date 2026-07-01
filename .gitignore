@@ -18,6 +18,8 @@ data/curated/*
 # Environment
 .env
 .env.local
+*.env.local.bak
+*.bak
 .dbt/
 
 # Local runtime and logs

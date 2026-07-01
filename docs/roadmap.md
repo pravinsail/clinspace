@@ -13,9 +13,9 @@ This document is the current roadmap for ClinSpace. It consolidates:
 
 It should be read together with:
 
-- [workspace-product-audit.md](/Users/pravinsail/selfhosted/clinspace/docs/workspace-product-audit.md:1)
-- [architecture.md](/Users/pravinsail/selfhosted/clinspace/docs/architecture.md:1)
-- [mvp.md](/Users/pravinsail/selfhosted/clinspace/docs/mvp.md:1)
+- [workspace-product-audit.md](<repo-root>/docs/workspace-product-audit.md:1)
+- [architecture.md](<repo-root>/docs/architecture.md:1)
+- [mvp.md](<repo-root>/docs/mvp.md:1)
 
 ## Current State
 
@@ -31,7 +31,7 @@ The immediate product opportunity is not broadening scope first. It is hardening
 
 ## What The Review Confirmed
 
-The latest major document, [workspace-product-audit.md](/Users/pravinsail/selfhosted/clinspace/docs/workspace-product-audit.md:1), is directionally correct and should remain the baseline debt review. This repo scan confirmed the following points from that audit:
+The latest major document, [workspace-product-audit.md](<repo-root>/docs/workspace-product-audit.md:1), is directionally correct and should remain the baseline debt review. This repo scan confirmed the following points from that audit:
 
 - the app reads dbt marts directly, not the canonical `clinspace.studies` or `clinspace.study_sites` tables
 - workspace assumptions are append-only and currently double as scenario storage
@@ -62,12 +62,12 @@ This affects schema design, API planning, and future write paths. The roadmap sh
 
 The app defaults to `DBT_MART_SCHEMA=clinspace_marts` in:
 
-- [study-queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/study-queries.ts:6)
-- [data-quality-queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/data-quality-queries.ts:6)
+- [study-queries.ts](<repo-root>/apps/web/lib/study-queries.ts:6)
+- [data-quality-queries.ts](<repo-root>/apps/web/lib/data-quality-queries.ts:6)
 
 But dbt materializes marts under schema `marts` in:
 
-- [dbt_project.yml](/Users/pravinsail/selfhosted/clinspace/dbt/dbt_project.yml:1)
+- [dbt_project.yml](<repo-root>/dbt/dbt_project.yml:1)
 
 That mismatch is still the fastest way to break local live mode.
 
@@ -81,9 +81,9 @@ The current scenario model is still not first-class:
 
 Relevant files:
 
-- [scenario-service.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/scenario-service.ts:1)
-- [scenario-queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/scenario-queries.ts:1)
-- [compare/page.tsx](/Users/pravinsail/selfhosted/clinspace/apps/web/app/studies/[sourceStudyId]/scenarios/compare/page.tsx:1)
+- [scenario-service.ts](<repo-root>/apps/web/lib/scenario-service.ts:1)
+- [scenario-queries.ts](<repo-root>/apps/web/lib/scenario-queries.ts:1)
+- [compare/page.tsx](<repo-root>/apps/web/app/studies/[sourceStudyId]/scenarios/compare/page.tsx:1)
 
 ### 4. Validation and workflow integrity
 
@@ -96,8 +96,8 @@ The workspace form still lacks a proper validation and save-state model:
 
 Relevant files:
 
-- [workspace/actions.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/app/studies/[sourceStudyId]/workspace/actions.ts:1)
-- [workspace/page.tsx](/Users/pravinsail/selfhosted/clinspace/apps/web/app/studies/[sourceStudyId]/workspace/page.tsx:1)
+- [workspace/actions.ts](<repo-root>/apps/web/app/studies/[sourceStudyId]/workspace/actions.ts:1)
+- [workspace/page.tsx](<repo-root>/apps/web/app/studies/[sourceStudyId]/workspace/page.tsx:1)
 
 ### 5. Testing and upgrade debt
 
@@ -109,8 +109,8 @@ The current web app package is very light:
 
 Relevant files:
 
-- [package.json](/Users/pravinsail/selfhosted/clinspace/apps/web/package.json:1)
-- [forecast.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/forecast.ts:1)
+- [package.json](<repo-root>/apps/web/package.json:1)
+- [forecast.ts](<repo-root>/apps/web/lib/forecast.ts:1)
 
 There is also a dependency risk signaled in `package-lock.json` for the pinned Next.js line, so framework upgrade planning should be part of the hardening phase rather than deferred indefinitely.
 
@@ -132,15 +132,15 @@ The documentation set now needs consolidation, not just more files.
 
 ### Keep and treat as current
 
-- [workspace-product-audit.md](/Users/pravinsail/selfhosted/clinspace/docs/workspace-product-audit.md:1)
+- [workspace-product-audit.md](<repo-root>/docs/workspace-product-audit.md:1)
 - module docs for 05 through 09 as implementation snapshots
 
 ### Update soon
 
-- [README.md](/Users/pravinsail/selfhosted/clinspace/README.md:1)
-- [apps/web/README.md](/Users/pravinsail/selfhosted/clinspace/apps/web/README.md:1)
-- [scripts/README.md](/Users/pravinsail/selfhosted/clinspace/scripts/README.md:1)
-- [supabase/README.md](/Users/pravinsail/selfhosted/clinspace/supabase/README.md:1)
+- [README.md](<repo-root>/README.md:1)
+- [apps/web/README.md](<repo-root>/apps/web/README.md:1)
+- [scripts/README.md](<repo-root>/scripts/README.md:1)
+- [supabase/README.md](<repo-root>/supabase/README.md:1)
 
 ### Specific fixes needed
 

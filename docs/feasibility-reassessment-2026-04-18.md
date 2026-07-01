@@ -32,23 +32,23 @@ The build currently passes in `apps/web`, and the feasibility workspace is not j
 ### Product and app surfaces
 
 - Study overview, study detail, workspace, forecast, scenarios, scenario comparison, and data-quality surfaces are in place.
-- Feasibility workspace routes are implemented under [apps/web/app/studies/[sourceStudyId]/feasibility](/Users/pravinsail/selfhosted/clinspace/apps/web/app/studies/[sourceStudyId]/feasibility).
-- Matching feasibility API routes are implemented under [apps/web/app/api/studies/[sourceStudyId]/feasibility](/Users/pravinsail/selfhosted/clinspace/apps/web/app/api/studies/[sourceStudyId]/feasibility).
-- The current production build succeeds from [apps/web/package.json](/Users/pravinsail/selfhosted/clinspace/apps/web/package.json:1).
+- Feasibility workspace routes are implemented under [apps/web/app/studies/[sourceStudyId]/feasibility](<repo-root>/apps/web/app/studies/[sourceStudyId]/feasibility).
+- Matching feasibility API routes are implemented under [apps/web/app/api/studies/[sourceStudyId]/feasibility](<repo-root>/apps/web/app/api/studies/[sourceStudyId]/feasibility).
+- The current production build succeeds from [apps/web/package.json](<repo-root>/apps/web/package.json:1).
 
 ### Data and schema
 
-- Feasibility schema exists in [supabase/migrations/0006_feasibility_workspace.sql](/Users/pravinsail/selfhosted/clinspace/supabase/migrations/0006_feasibility_workspace.sql:1).
-- Workspace extensibility and import-run migrations also exist in [0007_workspace_extensibility.sql](/Users/pravinsail/selfhosted/clinspace/supabase/migrations/0007_workspace_extensibility.sql:1) and [0008_workspace_import_runs.sql](/Users/pravinsail/selfhosted/clinspace/supabase/migrations/0008_workspace_import_runs.sql:1).
-- Mock feasibility datasets exist for three study states in [apps/web/lib/feasibility/mock-data.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/feasibility/mock-data.ts:1):
+- Feasibility schema exists in [supabase/migrations/0006_feasibility_workspace.sql](<repo-root>/supabase/migrations/0006_feasibility_workspace.sql:1).
+- Workspace extensibility and import-run migrations also exist in [0007_workspace_extensibility.sql](<repo-root>/supabase/migrations/0007_workspace_extensibility.sql:1) and [0008_workspace_import_runs.sql](<repo-root>/supabase/migrations/0008_workspace_import_runs.sql:1).
+- Mock feasibility datasets exist for three study states in [apps/web/lib/feasibility/mock-data.ts](<repo-root>/apps/web/lib/feasibility/mock-data.ts:1):
   - `NCT00000002` in review
   - `NCT00000001` draft / issue-heavy
   - `NCT00000003` approved / closed-loop example
 
 ### Write paths
 
-- Server actions exist for document, blocker, governance, handoff, evidence, capability, and protocol-fit updates in [actions.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/app/studies/[sourceStudyId]/feasibility/actions.ts:1).
-- Query-layer write functions exist in [apps/web/lib/feasibility/queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/feasibility/queries.ts:1).
+- Server actions exist for document, blocker, governance, handoff, evidence, capability, and protocol-fit updates in [actions.ts](<repo-root>/apps/web/app/studies/[sourceStudyId]/feasibility/actions.ts:1).
+- Query-layer write functions exist in [apps/web/lib/feasibility/queries.ts](<repo-root>/apps/web/lib/feasibility/queries.ts:1).
 - Upsert-based write behavior is in place for site capability and protocol-fit data.
 
 ## Tech Debt Still Valid
@@ -75,9 +75,9 @@ These debt items are still supported by the codebase review.
 
 - The app still reads dbt marts for core study/data-quality views while feasibility reads operational tables. The serving-layer boundary is still not fully settled.
 - The `DBT_MART_SCHEMA` default still conflicts with dbt's configured `marts` schema in:
-  - [apps/web/lib/study-queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/study-queries.ts:1)
-  - [apps/web/lib/data-quality-queries.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/data-quality-queries.ts:1)
-  - [dbt/dbt_project.yml](/Users/pravinsail/selfhosted/clinspace/dbt/dbt_project.yml:1)
+  - [apps/web/lib/study-queries.ts](<repo-root>/apps/web/lib/study-queries.ts:1)
+  - [apps/web/lib/data-quality-queries.ts](<repo-root>/apps/web/lib/data-quality-queries.ts:1)
+  - [dbt/dbt_project.yml](<repo-root>/dbt/dbt_project.yml:1)
 - There is still no real automated app test suite beyond build/lint and dbt constraints.
 
 ## Documentation Items That Are Now Outdated
@@ -86,16 +86,16 @@ These items should no longer be treated as current debt statements.
 
 - The claim that `scripts/synthesize/` does not exist is outdated. The directory is present in the current repo.
 - The claim that `data/curated/` does not exist is outdated. The directory is present in the current repo.
-- The older scenario-comparison concern about hard-coded `Baseline` and `Revised` defaults is outdated. Current comparison logic falls back to first and second available scenarios in [apps/web/lib/scenario-service.ts](/Users/pravinsail/selfhosted/clinspace/apps/web/lib/scenario-service.ts:1).
-- The `NCT00000002` mock-data gap in [docs/feasibility-v02-completion.md](/Users/pravinsail/selfhosted/clinspace/docs/feasibility-v02-completion.md:1) is outdated. `NCT00000002` is now fully populated across documents, program items, sites, capabilities, performance, protocol, evidence, blockers, governance, and handoff.
+- The older scenario-comparison concern about hard-coded `Baseline` and `Revised` defaults is outdated. Current comparison logic falls back to first and second available scenarios in [apps/web/lib/scenario-service.ts](<repo-root>/apps/web/lib/scenario-service.ts:1).
+- The `NCT00000002` mock-data gap in [docs/feasibility-v02-completion.md](<repo-root>/docs/feasibility-v02-completion.md:1) is outdated. `NCT00000002` is now fully populated across documents, program items, sites, capabilities, performance, protocol, evidence, blockers, governance, and handoff.
 
 ## Documentation Gaps Still Needing Update
 
-- [README.md](/Users/pravinsail/selfhosted/clinspace/README.md:1) still under-represents the feasibility workspace in its implementation summary.
-- [apps/web/README.md](/Users/pravinsail/selfhosted/clinspace/apps/web/README.md:1) is clearly stale and only describes the earliest app slice.
-- [docs/architecture.md](/Users/pravinsail/selfhosted/clinspace/docs/architecture.md:1) still reads as an intended design more than the current runtime shape.
-- [docs/mvp.md](/Users/pravinsail/selfhosted/clinspace/docs/mvp.md:1) still lists several capabilities as target-MVP items even though feasibility workspace functionality now exists in code.
-- [docs/local-setup.md](/Users/pravinsail/selfhosted/clinspace/docs/local-setup.md:1) still documents manual query edits for schema mismatch instead of treating the env/schema contract as a product bug to eliminate.
+- [README.md](<repo-root>/README.md:1) still under-represents the feasibility workspace in its implementation summary.
+- [apps/web/README.md](<repo-root>/apps/web/README.md:1) is clearly stale and only describes the earliest app slice.
+- [docs/architecture.md](<repo-root>/docs/architecture.md:1) still reads as an intended design more than the current runtime shape.
+- [docs/mvp.md](<repo-root>/docs/mvp.md:1) still lists several capabilities as target-MVP items even though feasibility workspace functionality now exists in code.
+- [docs/local-setup.md](<repo-root>/docs/local-setup.md:1) still documents manual query edits for schema mismatch instead of treating the env/schema contract as a product bug to eliminate.
 
 ## New Improvement Areas To Add
 
