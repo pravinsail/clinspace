@@ -34,6 +34,8 @@ export default async function RootLayout({
               <nav className="nav">
                 <Link href="/">Overview</Link>
                 <Link href="/studies">Studies</Link>
+                <Link href="/portfolio/country-feasibility">Country Feasibility</Link>
+                <Link href="/portfolio/competition">Competition</Link>
                 <Link href="/data-quality">Data Quality</Link>
               </nav>
             </header>

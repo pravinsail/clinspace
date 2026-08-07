@@ -26,6 +26,11 @@ const SECTIONS = [
     path: (id: string) => `/studies/${id}/feasibility/sites`
   },
   {
+    label: "Investigators",
+    description: "Investigator ranking by trial history and sponsor relationships",
+    path: (id: string) => `/studies/${id}/feasibility/investigators`
+  },
+  {
     label: "Protocol",
     description: "Site-level patient estimates and protocol fit",
     path: (id: string) => `/studies/${id}/feasibility/protocol`
